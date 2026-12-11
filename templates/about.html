@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pothole Detection – About</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            background: url('{{ url_for('static', filename='about.gif') }}');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 1000px;
+            background: rgba(0, 0, 0, 0.45);
+            backdrop-filter: blur(8px);
+            padding: 30px 40px;
+            border-radius: 16px;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.5);
+            animation: fadeIn 1.5s ease;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 20px;
+            text-shadow: 0px 3px 10px rgba(0, 0, 0, 0.4);
+        }
+
+        p {
+            line-height: 1.7;
+            font-size: 18px;
+            margin-bottom: 18px;
+            text-align: justify;
+        }
+
+        .btn {
+            display: block;
+            margin: 25px auto 0;
+            padding: 14px 28px;
+            font-size: 18px;
+            background: linear-gradient(135deg, #66ffcc, #0099ff);
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 600;
+            color: #000;
+            transition: 0.3s;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.3);
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            background: linear-gradient(135deg, #88ffee, #33bbff);
+            box-shadow: 0 8px 22px rgba(0,0,0,0.45);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🛣️ About the Pothole Detection System</h1>
+
+        <p>
+            Roads are one of the most essential parts of transportation infrastructure. However, over time,
+            factors like heavy traffic, rainfall, and poor maintenance cause potholes to form. These potholes
+            not only damage vehicles but also increase the risk of accidents, delays, and discomfort for
+            commuters. 🚗💥  
+        </p>
+
+        <p>
+            Our **AI-powered Pothole Detection System** uses advanced deep learning and computer vision to
+            automatically detect potholes from images or video footage. 📸🤖  
+            The system helps road authorities monitor road conditions, identify damaged areas faster, and make
+            data-driven maintenance decisions.
+        </p>
+
+        <p>
+            📌 **Why Pothole Detection is Important?**  
+            - 🚧 Reduces traffic accidents caused by sudden potholes  
+            - 🚗 Minimizes vehicle repair costs  
+            - 🌧️ Helps identify damage caused by rain & seasonal conditions  
+            - 🏙️ Improves city infrastructure and road safety  
+            - 📍 Enables smart-city monitoring systems  
+        </p>
+
+        <p>
+            With automated pothole detection, cities can map damaged areas, prioritize repairs, and create 
+            smoother and safer travel experiences. This technology is a crucial step toward modern, intelligent 
+            transportation systems. 🌐✨
+        </p>
+
+        <button class="btn" onclick="window.location.href='/'">🏠 Return Home</button>
+    </div>
+
+</body>
+</html>
